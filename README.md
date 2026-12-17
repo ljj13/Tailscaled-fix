@@ -28,10 +28,6 @@ Wi-Fi/移动数据切换由 watchdog 自动更新物理网络策略；测试中�
 该项目源自 [anasfanani/Magisk-Tailscaled](https://github.com/anasfanani/Magisk-Tailscaled)。
 本仓库使用的 `v1.102.5` 基线来自 [keweiya/tailscaled](https://github.com/keweiya/tailscaled)。
 
-本版新增 Peers 页面、脱敏诊断报告预览/复制/保存、网络变化同步优化，以及 Android 系统主题跟随修复。KernelSU 已通过 Redmi 真机验收；APatch 尚未真机验收。
-
-本次不包含 Exit Node Client 或选择器；Exit scoped-policy 保持独立 DRAFT，IPv4 TLS 故障仍 unresolved。
-
 ## 安装与升级
 
 1. 从[本仓库 Releases](https://github.com/ljj13/Tailscaled-fix/releases)
