@@ -2,13 +2,13 @@
 
 [简体中文](README.md) | **English**
 
-This release adds Peers, redacted diagnostic preview/copy/save, faster network-change synchronization and Android system theme following. Redmi/KernelSU device acceptance passed; APatch has not been device-tested. Exit Node Client and its selector are not included. Exit scoped-policy remains a separate DRAFT; its IPv4 TLS issue is unresolved.
-
 Maintained by **FogPurification**. Current release:
 [v1.102.5-dnsfix.2-webui.4](https://github.com/ljj13/Tailscaled-fix/releases/tag/v1.102.5-dnsfix.2-webui.4).
-It combines the Redmi-verified Android DNS fixes, a Miuix-inspired WebUI and
-one-time Android device-name initialization, network diagnostics and the outer IPv6
-routing fix on the pinned Tailscale `v1.102.5` base.
+It combines the Redmi-verified Android DNS fixes, a Miuix-inspired WebUI,
+network diagnostics and Peers, redacted diagnostic reports, network-change
+synchronization improvements, one-time Android device-name initialization,
+system theme following and the outer IPv6 routing fix on the pinned
+Tailscale `v1.102.5` base.
 See the [usage guide (Chinese)](docs/USAGE.md), [release notes](docs/releases/v1.102.5-dnsfix.2-webui.4.md),
 [DNS audit and device tests](docs/dns/DNS_FIX.md),
 [WebUI design and tests](docs/WEBUI_MIUIX.md),

@@ -5,7 +5,8 @@
 由 **FogPurification** 维护。当前发布版本：
 [v1.102.5-dnsfix.2-webui.4](https://github.com/ljj13/Tailscaled-fix/releases/tag/v1.102.5-dnsfix.2-webui.4)。
 基于 Tailscale `v1.102.5`，包含已通过 Redmi 真机验收的 Android DNS 修复、
-Miuix 风格 WebUI、网络诊断、Android 默认设备名初始化与 outer IPv6 路由修复。
+Miuix 风格 WebUI、网络诊断、Peers 页面、脱敏诊断报告、网络变化同步优化、
+Android 默认设备名初始化、系统主题跟随与 outer IPv6 路由修复。
 
 相关文档：[使用指南](docs/USAGE.md)、[发布说明](docs/releases/v1.102.5-dnsfix.2-webui.4.md)、
 [DNS 审计与真机测试](docs/dns/DNS_FIX.md)、[WebUI 设计与测试](docs/WEBUI_MIUIX.md)、
